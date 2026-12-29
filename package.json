@@ -17,7 +17,10 @@
     "docx": "^9.2.0",
     "tesseract.js": "^6.0.1",
     "@imgly/background-removal": "1.7.0",
-    "onnxruntime-web": "1.21.0"
+    "onnxruntime-web": "1.21.0",
+"upscaler": "^1.0.0",
+"@tensorflow/tfjs": "^4.22.0",
+"@upscalerjs/esrgan-slim": "^1.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

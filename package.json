@@ -18,10 +18,11 @@
 "tesseract.js": "^6.0.1",
 "@imgly/background-removal": "1.7.0",
 "onnxruntime-web": "1.21.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.10.0",
-    "@types/react": "^19.0.0",
+  "onnxruntime-web": "1.21.0",
+"upscaler": "^1.0.0",
+"@tensorflow/tfjs": "^4.22.0",
+"@upscalerjs/esrgan-slim": "^1.0.0"
+},
     "@types/react-dom": "^19.0.0",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Download, FilePdf, Upload } from "lucide-react";
+import { Download, FileText, Upload } from "lucide-react";
 
 export default function PDFCompressor() {
   const inputRef = useRef<HTMLInputElement>(null);
@@ -153,7 +153,7 @@ export default function PDFCompressor() {
       <div className="mx-auto max-w-2xl">
         <div className="mb-8 text-center">
           <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100 text-blue-600 dark:bg-blue-900/30">
-            <FilePdf size={34} />
+            <FileText size={34} />
           </div>
 
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
@@ -182,7 +182,7 @@ export default function PDFCompressor() {
           ) : (
             <div className="rounded-xl border border-gray-200 p-5 dark:border-gray-700">
               <div className="flex items-center gap-3">
-                <FilePdf className="text-red-500" size={35} />
+                <FileText className="text-red-500" size={35} />
                 <div className="min-w-0 flex-1">
                   <p className="break-all font-semibold text-gray-800 dark:text-white">
                     {file.name}

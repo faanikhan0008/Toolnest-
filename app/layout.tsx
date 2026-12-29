@@ -1,29 +1,79 @@
+
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  export const metadata: Metadata = {
   metadataBase: new URL("https://toolnest-sooty-three.vercel.app"),
-  alternates: {
-    canonical: "/",
-  },
+
   title: {
-  alternates: {
-    canonical: "/",
+    default: "ToolNest - Free Online Tools for Everyday Work",
+    template: "%s | ToolNest",
   },
-  title: {
-  title: { default: "ToolNest — Free Online Tools for Everyday Work", template: "%s | ToolNest" },
-  description: "Simple, secure and useful free online tools for PDFs, images, text and productivity. Get work done faster with ToolNest.",
+
+  description:
+    "Use free online tools for PDF conversion, image editing, text processing, calculations and productivity. Fast, simple and easy tools with ToolNest.",
+
   applicationName: "ToolNest",
-  robots: { index: true, follow: true },
-  openGraph: {
-    type: "website", siteName: "ToolNest",
-    title: "ToolNest — Free Online Tools for Everyday Work",
-    description: "PDF, image, text and productivity tools in one simple workspace."
+
+  keywords: [
+    "ToolNest",
+    "free online tools",
+    "PDF tools",
+    "PDF converter",
+    "image tools",
+    "image compressor",
+    "image resizer",
+    "background remover",
+    "word counter",
+    "JSON formatter",
+    "password generator",
+    "percentage calculator",
+    "age calculator",
+    "QR code generator",
+    "online productivity tools",
+  ],
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
   },
-  twitter: { card: "summary_large_image", title: "ToolNest — Free Online Tools", description: "Useful online tools to make your work easier." }
+
+  alternates: {
+    canonical: "/",
+  },
+
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "/",
+    siteName: "ToolNest",
+    title: "ToolNest - Free Online Tools for Everyday Work",
+    description:
+      "Convert PDFs, edit images, format text and use helpful productivity tools in one simple workspace.",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "ToolNest - Free Online Tools",
+    description:
+      "Free online PDF, image, text and productivity tools. Get your work done faster with ToolNest.",
+  },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
 }
+

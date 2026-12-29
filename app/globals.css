@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f8f9fc; color: #14213d; font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+::selection { background: #e0e7ff; color: #312e81; }
+.container-wide { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
+.site-header { background: rgba(255,255,255,.88); backdrop-filter: blur(16px); border-bottom: 1px solid #edf0f5; }
+.nav-link { color: #596579; font-size: 14px; font-weight: 600; transition: color .2s; }
+.nav-link:hover { color: #4f46e5; }
+.hero-grid { background-image: radial-gradient(#d9def0 1px, transparent 1px); background-size: 22px 22px; }
+.tool-card { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(20,33,61,.09); border-color: #c7d2fe; }
+.dark body { background: #0b1020; color: #f8fafc; }
+@media (max-width: 640px) {
+  .container-wide { width: min(100% - 28px, 1160px); }
+}

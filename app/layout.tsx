@@ -15,6 +15,9 @@ export const metadata: Metadata = {
     "Use free online tools for PDF conversion, image editing, text processing, calculations and productivity. Fast, simple and easy tools with ToolNest.",
 
   applicationName: "ToolNest",
+  verification: {
+  google: "YOU0u5TkLu8DNIle61GMwxfWH3zR5lGsRlVBWlD8yPg",
+},
 
   keywords: [
     "ToolNest",

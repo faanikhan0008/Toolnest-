@@ -73,7 +73,6 @@ export default function PDFCompressor() {
         canvas.height = Math.ceil(viewport.height);
 
         await page.render({
-          await page.render({
   canvasContext: context,
   viewport,
 }).promise;

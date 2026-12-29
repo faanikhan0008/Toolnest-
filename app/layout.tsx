@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://toolnest-sooty-three.vercel.app"), export const metadata: Metadata = {
+  export const metadata: Metadata = {
   metadataBase: new URL("https://toolnest-sooty-three.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
+  title: {
   alternates: {
     canonical: "/",
   },

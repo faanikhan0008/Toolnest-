@@ -73,10 +73,10 @@ export default function PDFCompressor() {
         canvas.height = Math.ceil(viewport.height);
 
         await page.render({
-          canvasContext: context,
-          viewport,
-          canvas,
-        }).promise;
+          await page.render({
+  canvasContext: context,
+  viewport,
+}).promise;
 
         const imageData = canvas.toDataURL("image/jpeg", selected.quality);
         const imageBytes = await fetch(imageData).then((res) =>

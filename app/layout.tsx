@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.example.com"),
+  metadataBase: new URL("https://toolnest-sooty-three.vercel.app"),
   title: { default: "ToolNest — Free Online Tools for Everyday Work", template: "%s | ToolNest" },
   description: "Simple, secure and useful free online tools for PDFs, images, text and productivity. Get work done faster with ToolNest.",
   applicationName: "ToolNest",

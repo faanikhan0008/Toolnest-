@@ -46,7 +46,7 @@ export default function AIImageEnhancer() {
       const [{ default: Upscaler }, { default: model }] =
         await Promise.all([
           import("upscaler"),
-          import("@upscalerjs/esrgan-slim/2x"),
+          import("@upscalerjs/esrgan-slim/2x")
         ]);
 
       const upscaler = new Upscaler({ model });
